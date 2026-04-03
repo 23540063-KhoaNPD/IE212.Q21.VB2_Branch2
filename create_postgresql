@@ -1,0 +1,7 @@
+CREATE TABLE metrics (
+    window_start TIMESTAMP,
+    window_end TIMESTAMP,
+    event TEXT,
+    event_count INT,
+    total_amount DOUBLE PRECISION
+);

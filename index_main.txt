@@ -1,0 +1,33 @@
+step 1:
+http://localhost:3000
+user: admin
+pass: admin
+
+step 2: add data source
+chọn postgresql
+host: postgres:5432
+db: streaming
+User/pass: spark/spark
+
+Step 3: sample query
+SELECT
+  window_start as time,
+  total_amount,
+  event
+FROM metrics
+ORDER BY time DESC
+
+Bước 4: Tạo biểu đồ
+Time series chart
+Group theo event
+Realtime refresh (5s)
+
+8. Phân tích real-time bạn có thể làm
+1. KPI theo thời gian
+Số event / giây
+Doanh thu realtime
+2. Phát hiện bất thường
+alerts = agg.filter("total_amount > 1000")
+3. User behavior
+click → purchase conversion
+funnel analysis
